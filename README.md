@@ -12,6 +12,15 @@ La aplicación guía al usuario a través de 4 etapas secuenciales, donde cada a
 3. **Beber la limonada:** Tocar el vaso lleno para disfrutar de la refrescante limonada.
 4. **Reiniciar:** Tocar el vaso vacío para volver a empezar el ciclo.
 
+### 📸 Capturas de Pantalla
+
+<p align="center">
+  <img src="img/img.png" width="22%" title="Paso 1: Seleccionar el limón" />
+  <img src="img/img_1.png" width="22%" title="Paso 2: Exprimir el limón" />
+  <img src="img/img_2.png" width="22%" title="Paso 3: Beber la limonada" />
+  <img src="img/img_3.png" width="22%" title="Paso 4: Reiniciar" />
+</p>
+
 ---
 
 ## 🚀 Características Principales
